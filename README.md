@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pallav%20Anand&fontSize=60&fontColor=00d4ff&fontAlignY=38&desc=Python%20Backend%20%7C%20AWS%20%7C%20DevOps%20%7C%20MLOps&descAlignY=58&descColor=a8d8ea&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pallav%20Anand&fontSize=60&fontColor=00d4ff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Python%20%7C%20AWS%20%7C%20DevOps%20%7C%20MLOps&descAlignY=58&descColor=a8d8ea&animation=fadeIn" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=00D4FF&center=true&vCenter=true&width=750&lines=🐍+Python+Backend+Engineer+%7C+FastAPI+%26+Microservices;☁️+AWS+Cloud+Architect+%7C+Lambda+%7C+EKS+%7C+SageMaker;🔧+DevOps+Engineer+%7C+Terraform+%7C+Docker+%7C+Kubernetes;🤖+MLOps+Specialist+%7C+End-to-End+ML+Lifecycle;📦+3%2B+TB%2Fday+pipelines+%7C+99.9%25+uptime+%7C+35%25+faster+inference)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=00D4FF&center=true&vCenter=true&width=750&lines=🤖+AI+Engineer+%7C+RAG+%2B+LLMs+%2B+Vector%2FGraph+DBs;🐍+Python+Backend+Engineer+%7C+FastAPI+%26+Microservices;☁️+AWS+Cloud+%7C+Lambda+%7C+EKS+%7C+SageMaker;🔧+DevOps+Engineer+%7C+Terraform+%7C+Docker+%7C+Kubernetes;📦+3%2B+TB%2Fday+pipelines+%7C+99.9%25+uptime+%7C+35%25+faster+inference)](https://git.io/typing-svg)
 
 <br/>
 
@@ -19,14 +19,15 @@
 
 ```python
 class PallavAnand:
-    role        = "Software Engineer → Targeting: Python Backend | AWS | DevOps | MLOps"
+    role        = "AI Engineer → Python Backend | AWS | DevOps | MLOps"
     experience  = "3+ Years in Production Systems"
     location    = "India 🇮🇳"
     education   = "M.Tech CS – Galgotias University (2025)"
 
-    currently_at = "Broadway Infotech — Software Developer (Nov 2025–Present)"
+    currently_at = "AiQMEN — Artificial Intelligence Engineer (May 2026–Present)"
 
     open_to      = [
+        "AI Engineer / GenAI Engineer",
         "Python Backend Engineer",
         "AWS Cloud / DevOps Engineer",
         "MLOps / ML Engineer",
@@ -51,6 +52,16 @@ class PallavAnand:
 <tr>
 <td width="50%">
 
+### 🤖 AI / GenAI
+- **RAG pipelines** with LLMs for context-aware retrieval
+- **Vector Database (Qdrant)** for semantic search
+- **Graph Database (Neo4j)** for graph-based reasoning
+- LangChain · Prompt Engineering
+- Claude Code for AI-assisted development
+
+</td>
+<td width="50%">
+
 ### 🐍 Python Backend
 - **FastAPI** microservices with async I/O
 - REST API design + JWT/OAuth2 auth
@@ -59,6 +70,8 @@ class PallavAnand:
 - Scalable API architecture patterns
 
 </td>
+</tr>
+<tr>
 <td width="50%">
 
 ### ☁️ AWS Cloud
@@ -69,8 +82,6 @@ class PallavAnand:
 - Multi-AZ, fault-tolerant architectures
 
 </td>
-</tr>
-<tr>
 <td width="50%">
 
 ### 🔧 DevOps & CI/CD
@@ -81,9 +92,11 @@ class PallavAnand:
 - Prometheus · Grafana · CloudWatch
 
 </td>
-<td width="50%">
+</tr>
+<tr>
+<td width="50%" colspan="2">
 
-### 🤖 MLOps & AI/ML
+### 🧠 MLOps & ML
 - End-to-end ML lifecycle on SageMaker
 - PyTorch · TensorFlow · BERT · LSTM
 - MLflow experiment tracking & versioning
@@ -99,6 +112,12 @@ class PallavAnand:
 ## 🛠️ Tech Stack
 
 <div align="center">
+
+**AI / GenAI**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
 
 **Backend & APIs**
 
@@ -152,9 +171,10 @@ class PallavAnand:
 
 | 🏢 Company | 🎯 Role | 📅 Period | 💡 Key Win |
 |---|---|---|---|
-| **Broadway Infotech** | Software Developer | Nov 2025 – Present | −50% infra setup time via Terraform IaC |
+| **AiQMEN** | Artificial Intelligence Engineer | May 2026 – Present | RAG pipelines with Qdrant + Neo4j for GenAI retrieval |
+| **Broadway Infotech** | Software Developer | Nov 2025 – May 2026 | −50% infra setup time via Terraform IaC |
 | **NextCS Optima** | Software Engineer | May – Oct 2025 | Real-time ML inference on SageMaker + Lambda |
-| **Amazon** | AVOC Associate – ML IT Data | Aug 2021 – Sep 2023 | 3+ TB/day ETL · <200ms Kafka streaming |
+| **Amazon** | ML Data Engineer (2 roles) | Aug 2021 – Sep 2023 | 3+ TB/day ETL · <200ms Kafka streaming |
 
 ---
 
@@ -186,15 +206,15 @@ class PallavAnand:
 
 ---
 
-## 🏗️ MLOps Pipeline I Build
+## 🏗️ GenAI + MLOps Pipeline I Build
 
 ```
-  RAW DATA         TRAIN           TRACK           SERVE          MONITOR
-─────────────    ──────────    ─────────────    ──────────    ────────────────
- Kafka Ingest  → PyTorch/TF  → MLflow Expts  → SageMaker  → Prometheus Alerts
- Spark ETL     → BERT/LSTM   → S3 Registry   → Lambda     → Grafana Dashboards
- AWS Glue      → Scikit-learn → Model Vers.  → EKS/ECS    → Auto-Retrain Trig.
- Flink Stream  → Feature Eng.→ A/B Testing   → FastAPI    → CloudWatch Logs
+  RAW DATA         RETRIEVE/TRAIN      TRACK           SERVE          MONITOR
+─────────────    ──────────────────  ─────────────    ──────────    ────────────────
+ Kafka Ingest  →  Qdrant Vector DB  → MLflow Expts  → SageMaker  → Prometheus Alerts
+ Spark ETL     →  Neo4j Graph DB    → S3 Registry   → Lambda     → Grafana Dashboards
+ AWS Glue      →  RAG / LLM Layer   → Model Vers.   → EKS/ECS    → Auto-Retrain Trig.
+ Flink Stream  →  PyTorch/BERT/LSTM → A/B Testing   → FastAPI    → CloudWatch Logs
 ```
 
 ---
@@ -203,13 +223,13 @@ class PallavAnand:
 
 ### 💬 Ask Me About
 
-`Python Microservices` · `AWS SageMaker MLOps` · `Terraform IaC` · `Kafka Streaming` · `Kubernetes Orchestration` · `CI/CD Pipeline Design` · `NLP & BERT`
+`RAG & LLM Pipelines` · `Vector/Graph DBs (Qdrant, Neo4j)` · `Python Microservices` · `AWS SageMaker MLOps` · `Terraform IaC` · `Kafka Streaming` · `Kubernetes Orchestration` · `CI/CD Pipeline Design`
 
 ---
 
 ### 📫 I'm Currently Open To
 
-**Full-Time · Contract · Remote** roles in **Python Backend · AWS DevOps · MLOps Engineering**
+**Full-Time · Contract · Remote** roles in **AI Engineering · Python Backend · AWS DevOps · MLOps**
 
 [![LinkedIn](https://img.shields.io/badge/Let's%20Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pallavanand305)
 [![Email](https://img.shields.io/badge/Drop%20a%20Mail-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pallavanand305@gmail.com)

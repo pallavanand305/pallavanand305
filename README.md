@@ -123,8 +123,6 @@ class PallavAnand:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=python&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
@@ -172,7 +170,7 @@ class PallavAnand:
 | 🏢 Company | 🎯 Role | 📅 Period | 💡 Key Win |
 |---|---|---|---|
 | **AiQMEN** | Artificial Intelligence Engineer | May 2026 – Present | RAG pipelines with Qdrant + Neo4j for GenAI retrieval |
-| **Broadway Infotech** | Software Developer | Nov 2025 – May 2026 | −50% infra setup time via Terraform IaC |
+| **Broadway Infotech** | Software Developer | Nov 2025 – Feb 2026 | −50% infra setup time via Terraform IaC |
 | **NextCS Optima** | Software Engineer | May – Oct 2025 | Real-time ML inference on SageMaker + Lambda |
 | **Amazon** | ML Data Engineer (2 roles) | Aug 2021 – Sep 2023 | 3+ TB/day ETL · <200ms Kafka streaming |
 

@@ -171,7 +171,7 @@ class PallavAnand:
 |---|---|---|---|
 | **AiQMEN** | Artificial Intelligence Engineer | May 2026 – Present | RAG pipelines with Qdrant + Neo4j for GenAI retrieval |
 | **Broadway Infotech** | Software Developer | Nov 2025 – Feb 2026 | −50% infra setup time via Terraform IaC |
-| **NextCS Optima** | Software Engineer | May – Oct 2025 | Real-time ML inference on SageMaker + Lambda |
+| **NextCS Optima** | Software Engineer | May 2025 – Oct 2025 | Real-time ML inference on SageMaker + Lambda |
 | **Amazon** | ML Data Engineer (2 roles) | Aug 2021 – Sep 2023 | 3+ TB/day ETL · <200ms Kafka streaming |
 
 ---
